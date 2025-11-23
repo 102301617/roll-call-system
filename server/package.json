@@ -1,0 +1,35 @@
+{
+  "name": "roll-call-server",
+  "version": "1.0.0",
+  "description": "课堂点名系统后端服务",
+  "main": "dist/app.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "init-db": "node init-database.js",
+    "test-db": "node test-connection.js",
+    "init-sample-data": "node init-sample-data.js",
+    "kill-port": "node kill-port.js",
+    "check-students": "node check-students.js",
+    "test-export": "node test-export.js",
+    "performance-test": "node performance-test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "multer": "^2.0.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/multer": "^1.4.13",
+    "@types/node": "^20.10.6",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3"
+  }
+}
+

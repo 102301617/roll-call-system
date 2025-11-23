@@ -1,0 +1,31 @@
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.call-result-card {
+  text-align: center;
+  padding: 40px;
+  margin: 20px 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.call-result-card h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.call-result-card .student-info {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.call-result-card .student-id {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
